@@ -8,11 +8,13 @@ namespace Grocery.Core.Data.Repositories
         private readonly List<Product> products;
         public ProductRepository()
         {
-            products = [
-                new Product(1, "Melk", 300, new DateOnly(2025, 9, 25)),
-                new Product(2, "Kaas", 100, new DateOnly(2025, 9, 30)),
-                new Product(3, "Brood", 400, new DateOnly(2025, 9, 12)),
-                new Product(4, "Cornflakes", 0, new DateOnly(2025, 12, 31))];
+            products = new List<Product>
+            { 
+                new Product(1, "Melk", 300, new DateOnly(2025, 9, 25), 1.99m),
+                new Product(2, "Kaas", 100, new DateOnly(2025, 9, 30), 2.49m),
+                new Product(3, "Brood", 400, new DateOnly(2025, 9, 12), 1.50m),
+                new Product(4, "Cornflakes", 0, new DateOnly(2025, 12, 31), 3.49m)
+            };
         }
         public List<Product> GetAll()
         {
